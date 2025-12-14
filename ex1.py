@@ -1,0 +1,11 @@
+import streamlit as st
+st.write('my first app')
+st.title('python')
+st.header('hello')
+st.text('krushna')
+st.text_input('enter text')
+a=st.number_input('enter a number')
+st.button('click me')
+st.selectbox('fruits:',['  ''banana','apple','mango'])
+st.checkbox('class',['BCA','BCS','BBA'])
+st.radio('class',['add','sub'])
